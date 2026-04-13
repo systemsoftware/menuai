@@ -18,6 +18,31 @@ Since MenuAI utilizes the native Apple Foundation Models, it requires:
 * **Apple Intelligence Eligible Device** (M-series Silicon or newer).
 * **Apple Intelligence Enabled** in System Settings.
 
+## Setup & Installation
+
+### 1. Installation
+1.  **Clone the Repository**:
+    ```bash
+    git clone https://github.com/systemsoftware/menuai.git
+    ```
+2.  **Open in Xcode**: Launch Xcode and open the `menuai.xcodeproj` file.
+
+### 2. Build Configuration
+1.  In the **Project Navigator**, select the blue **menuai** project icon.
+2.  Go to the **Signing & Capabilities** tab.
+3.  Select your **Development Team** and ensure the **Bundle Identifier** is unique.
+
+### 3. Running the App
+1.  Press **⌘R** or click the **Play** button in Xcode to build and run the application.
+2.  The app will launch as an accessory (menu bar) utility.
+3.  Locate the **sparkles** icon in your macOS menu bar to begin.
+
+### 4. Initial Configuration
+Upon first launch, it is recommended to:
+1.  Click the menu bar icon and select **Settings**.
+2.  Enter your preferred **System Instructions** (e.g., "You are a concise programming assistant").
+3.  Adjust the **Temperature** and **Max Tokens** to fit your typical use case.
+
 ## 📂 Project Structure
 
 * **`menuaiApp.swift`**: The application entry point. It configures the app as an accessory (menu bar focused) and defines the `MenuBarExtra` and Window scenes.

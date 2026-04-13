@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct NodeDriveFSApp: App {
+struct MenuAI: App {
     
     init() {
         NotificationCenter.default.addObserver(

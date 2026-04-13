@@ -49,7 +49,7 @@ struct ContentView: View {
     private var query: String = ""
     
     @State
-    var session = LanguageModelSession()
+    var session: LanguageModelSession? = LanguageModelSession()
     
     @State
     var hasSession = false
@@ -103,7 +103,7 @@ struct ContentView: View {
                             hasSession = true
                             let options = GenerationOptions(temperature: $temp.wrappedValue, maximumResponseTokens: $maxTokens.wrappedValue)
                             
-                            let result = try await session.respond(
+                            let result = try await session!.respond(
                                             to: currentQuery,
                                             options: options
                                         ).content
@@ -122,6 +122,7 @@ struct ContentView: View {
                 Button(action: {
                     hasSession = false
                     chat.removeAll()
+                    session = nil
                 }) {
                     Image(systemName: "arrow.counterclockwise")
                 }
