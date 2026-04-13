@@ -75,7 +75,7 @@ struct ContentView: View {
 
                                 
                                 GlassCard {
-                                    Text(item.response)
+                                    Text(.init(item.response))
                                         .textSelection(.enabled)
                                         .frame(maxWidth: .infinity, alignment: .leading)
                                 }
